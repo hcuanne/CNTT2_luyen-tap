@@ -1,0 +1,43 @@
+Họ tên: Nguyễn Hồng Quân
+Mã sinh viên:B26DTCN103
+Lớp: CNTT2
+Mã đề A
+
+Câu 1
+
+Trang mất màu vì đường dẫn CSS sai, dẫn đến lỗi 404.
+
+Sửa thành:
+<link rel="stylesheet" href="css/style.css">
+
+Sửa màu trong Elements rồi tải lại thì màu không còn.
+Muốn lưu lâu dài phải sửa trong tệp mã nguồn CSS.
+
+
+Câu 2
+
+Đường dẫn ban đầu:
+/tim?buoi=sang
+
+Sửa:
+<label for="q">Từ khóa</label>
+<input id="q" name="q" value="anh pho">
+
+Đường dẫn sau sửa:
+/tim?q=anh+pho&buoi=sang
+
+Checkbox không có trong dữ liệu vì chưa được chọn.
+
+
+Câu 3
+
+Chữ A có màu teal.
+Chữ B có màu purple.
+
+Vì bộ chọn lớp .note có độ ưu tiên cao hơn bộ chọn p.
+
+Thêm quy tắc cuối tệp CSS:
+
+.note {
+    color: navy;
+}
